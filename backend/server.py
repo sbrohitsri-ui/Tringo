@@ -22,6 +22,20 @@ JWT_SECRET = os.environ.get("JWT_SECRET", "tringo-dev-secret-key")
 JWT_ALG = "HS256"
 MOCK_OTP = "123456"
 
+# Phone-specific OTP overrides (digits-only key match).
+PHONE_OTP_OVERRIDES = {
+    "7893744143": "666666",
+    "7678077361": "666666",
+}
+
+
+def _digits(s: str) -> str:
+    return "".join(ch for ch in s if ch.isdigit())
+
+
+def _expected_otp(phone: str) -> str:
+    return PHONE_OTP_OVERRIDES.get(_digits(phone), MOCK_OTP)
+
 app = FastAPI(title="Tringo API")
 api_router = APIRouter(prefix="/api")
 
@@ -114,12 +128,13 @@ class AskTringoIn(BaseModel):
 # ---------------- Auth ----------------
 @api_router.post("/auth/request-otp")
 async def request_otp(payload: PhoneIn):
-    return {"ok": True, "message": f"OTP sent to {payload.phone}", "dev_otp": MOCK_OTP}
+    otp = _expected_otp(payload.phone)
+    return {"ok": True, "message": f"OTP sent to {payload.phone}", "dev_otp": otp}
 
 
 @api_router.post("/auth/verify-otp")
 async def verify_otp(payload: OtpIn):
-    if payload.otp != MOCK_OTP:
+    if payload.otp != _expected_otp(payload.phone):
         raise HTTPException(400, "Invalid OTP")
 
     user = await db.users.find_one({"phone": payload.phone}, {"_id": 0})
