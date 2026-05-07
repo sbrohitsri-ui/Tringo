@@ -1,0 +1,222 @@
+{
+  "theme_archetype": {
+    "domain": "Real Estate / SaaS / Operations",
+    "theme": "Light + Dark",
+    "archetype_selected": "Archetype 5 (Jewel & Luxury) with Archetype 4 (Swiss & High-Contrast) operational layout",
+    "reasoning": "Tringo is a premium residential SaaS app. It needs to feel like an expensive real-estate or fintech platform (Apple/Airbnb inspired) rather than a simple error/alert app. The 'Deep Premium Red' is balanced with calm neutrals, crisp typography, and bento-style grids to ensure high trust, clarity, and a luxurious feel."
+  },
+  "typography": {
+    "strategy": "The 'Old Money Tech' variant for Mobile - highly readable but premium. Using System default sans-serif for optimal native performance and 'Apple-like' feel, but with strict weight and tracking rules.",
+    "fonts": {
+      "headings": "System (San Francisco on iOS, Roboto on Android) - Weight: 700 (Bold) to 900 (Black)",
+      "body": "System (San Francisco on iOS, Roboto on Android) - Weight: 400 (Regular) to 500 (Medium)"
+    },
+    "hierarchy": {
+      "h1_hero": {
+        "size": 32,
+        "lineHeight": 38,
+        "weight": "800",
+        "letterSpacing": -0.5,
+        "usage": "Greeting on Home, Major Section Headers"
+      },
+      "h2_section": {
+        "size": 24,
+        "lineHeight": 30,
+        "weight": "700",
+        "letterSpacing": -0.3,
+        "usage": "Page Titles, Bottom Sheet Headers"
+      },
+      "h3_card_title": {
+        "size": 18,
+        "lineHeight": 24,
+        "weight": "600",
+        "letterSpacing": -0.2,
+        "usage": "Widget Titles, List Item Names"
+      },
+      "body_base": {
+        "size": 16,
+        "lineHeight": 24,
+        "weight": "400",
+        "letterSpacing": 0,
+        "usage": "General text, Descriptions"
+      },
+      "body_small": {
+        "size": 14,
+        "lineHeight": 20,
+        "weight": "400",
+        "letterSpacing": 0,
+        "usage": "Secondary text, Metadata, Subtitles"
+      },
+      "overline_label": {
+        "size": 12,
+        "lineHeight": 16,
+        "weight": "700",
+        "letterSpacing": 1.0,
+        "textTransform": "uppercase",
+        "usage": "Status tags, tiny headers above inputs"
+      }
+    }
+  },
+  "color_system": {
+    "light_mode": {
+      "background": "#FAFAFA",
+      "surface": "#FFFFFF",
+      "muted": "#F3F4F6",
+      "border": "#E5E7EB",
+      "primary": "#AE000A",
+      "primary_hover": "#8B0008",
+      "primary_soft": "#FEE2E2",
+      "accent_gold": "#D4AF37",
+      "accent_gray": "#6B7280",
+      "text_primary": "#111827",
+      "text_secondary": "#4B5563",
+      "text_muted": "#9CA3AF"
+    },
+    "dark_mode": {
+      "background": "#0B0B0C",
+      "surface": "#1A1B1E",
+      "surface_elevated": "#202226",
+      "muted": "#111214",
+      "border": "#2A2C31",
+      "primary": "#FF4D4F",
+      "primary_glow": "#AE000A",
+      "text_primary": "#F9FAFB",
+      "text_secondary": "#D1D5DB",
+      "text_muted": "#9CA3AF"
+    },
+    "status": {
+      "success": "#16A34A",
+      "warning": "#F59E0B",
+      "info": "#3B82F6",
+      "error": "#DC2626"
+    },
+    "gradients": {
+      "primary_action": ["#AE000A", "#DC2626"],
+      "dark_action": ["#7F1D1D", "#AE000A"],
+      "subtle_tint": "rgba(174,0,10,0.05)"
+    },
+    "rules": {
+      "primary_usage": "Use #AE000A sparingly. It is for primary CTAs, active tab indicators, and critical highlights. Do NOT use it for destructive/error actions (use #DC2626 instead).",
+      "balance": "Balance the red with the calm neutral UI (backgrounds and surfaces) to maintain a fintech/operations platform feel."
+    }
+  },
+  "spacing_and_layout": {
+    "scale": {
+      "2": 8,
+      "3": 12,
+      "4": 16,
+      "5": 20,
+      "6": 24,
+      "8": 32,
+      "10": 40,
+      "12": 48
+    },
+    "global": {
+      "screen_padding": 20,
+      "border_radius_card": 20,
+      "border_radius_button": 12,
+      "border_radius_pill": 9999
+    },
+    "bento_grid": {
+      "usage": "Use a staggered grid layout for the Home Page 'Feature Grid'. Mix square blocks (1:1) with wide rectangular blocks (2:1).",
+      "gap": 12
+    }
+  },
+  "component_rules": {
+    "buttons": {
+      "primary": {
+        "backgroundColor": "primary",
+        "textColor": "#FFFFFF",
+        "borderRadius": 12,
+        "minHeight": 52,
+        "fontWeight": "600"
+      },
+      "secondary": {
+        "backgroundColor": "muted",
+        "textColor": "text_primary",
+        "borderRadius": 12,
+        "minHeight": 52,
+        "fontWeight": "600"
+      }
+    },
+    "cards": {
+      "style": "Clean, flat backgrounds on Light Mode (#FFFFFF) against off-white background (#FAFAFA). In Dark Mode, use #1A1B1E.",
+      "shadow_light": "0px 4px 12px rgba(0, 0, 0, 0.03), 0px 1px 2px rgba(0, 0, 0, 0.05)",
+      "shadow_dark": "0px 4px 12px rgba(0, 0, 0, 0.2)",
+      "border": "1px solid border color, applied exclusively on dark mode or optionally on light mode for crisp edges",
+      "padding": 20
+    },
+    "inputs": {
+      "style": "Solid background (#F3F4F6 light, #111214 dark), no visible border until focused.",
+      "focus": "On focus, add a 2px solid border using the Primary Red.",
+      "height": 52,
+      "borderRadius": 12
+    },
+    "bottom_navigation": {
+      "style": "Apple-inspired Blur effect (frosted glass) if possible using expo-blur. Otherwise, solid Surface color.",
+      "icons": "Minimalist outlined icons. Active state icon becomes solid filled and takes the Primary Red color.",
+      "labels": "Tiny (10px), medium weight."
+    },
+    "floating_action_button": {
+      "usage": "'Ask Tringo' Assistant Button",
+      "style": "Gradient background (#AE000A to #DC2626), positioned bottom right above the nav bar. Rounded full (pill or circle). Add a soft red glow shadow (0px 8px 16px rgba(174,0,10,0.3))."
+    },
+    "headers": {
+      "home_header": "Profile icon on left (or right if RTL), Greeting text vertically stacked with building name.",
+      "behavior": "Blur overlay on scroll for all list views (Activity, Community)."
+    },
+    "rtl_support": {
+      "direction": "Ensure Flexbox layouts use `flex-direction: row` natively, React Native automatically flips this for RTL locales.",
+      "text_alignment": "Avoid hardcoding `left` or `right` alignments. Use `flex-start` and `flex-end`."
+    }
+  },
+  "motion_and_interaction": {
+    "transitions": "Use react-native-reanimated for smooth layout transitions. Spring physics preferred over linear easing.",
+    "press_states": "All pressable elements (Cards, Buttons, Grid items) MUST have an active opacity reduction (opacity: 0.7) or scale down (0.97) on press.",
+    "haptics": "Trigger light haptic feedback on tab changes, list refreshes, and successful action submissions (e.g., Complaint logged)."
+  },
+  "icons": {
+    "library": "@expo/vector-icons or lucide-react-native",
+    "style": "Stroke width 2px, rounded ends. Clean and modern. Avoid filled icons unless indicating an 'active' state."
+  },
+  "media_urls": {
+    "hero_announcement": [
+      {
+        "url": "https://images.unsplash.com/photo-1774685110718-c5b4fe026144?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwyfHxwcmVtaXVtJTIwbW9kZXJuJTIwcmVzaWRlbnRpYWwlMjBidWlsZGluZyUyMGV4dGVyaW9yfGVufDB8fHx8MTc3ODE2NzIxNnww&ixlib=rb-4.1.0&q=85",
+        "description": "Modern multi-story house with balconies and rooftop garden (Ideal for building showcase/banner)"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1758193431355-54df41421657?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODh8MHwxfHNlYXJjaHwxfHxwcmVtaXVtJTIwbW9kZXJuJTIwcmVzaWRlbnRpYWwlMjBidWlsZGluZyUyMGV4dGVyaW9yfGVufDB8fHx8MTc3ODE2NzIxNnww&ixlib=rb-4.1.0&q=85",
+        "description": "Modern building with glass facade (Alternative for announcement background)"
+      }
+    ],
+    "community_events": [
+      {
+        "url": "https://images.unsplash.com/photo-1768056088909-22a9159af2f7?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxOTB8MHwxfHNlYXJjaHwyfHxtb2Rlcm4lMjBjb21tdW5pdHklMjBnYXRoZXJpbmclMjBwZW9wbGV8ZW58MHx8fHwxNzc4MTY3MjE2fDA&ixlib=rb-4.1.0&q=85",
+        "description": "People gather in a modern plaza with fountains and greenery (For Community Feed placeholders)"
+      }
+    ],
+    "avatars": [
+      {
+        "url": "https://images.unsplash.com/photo-1758600587815-b654d1405e83?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzV8MHwxfHNlYXJjaHwzfHxwcm9mZXNzaW9uYWwlMjBkaXZlcnNlJTIwcG9ydHJhaXQlMjBzbWlsaW5nfGVufDB8fHx8MTc3ODE2NzIxNnww&ixlib=rb-4.1.0&q=85",
+        "description": "Smiling woman profile (User Profile Avatar)"
+      },
+      {
+        "url": "https://images.pexels.com/photos/5945343/pexels-photo-5945343.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+        "description": "Diverse team of colleagues (For Local Help / Directory contacts)"
+      }
+    ]
+  },
+  "accessibility_and_testing": {
+    "contrast": "Red (#AE000A) against White is highly legible. For white text on Red buttons, maintain font-weight > 600.",
+    "testing_attributes": "CRITICAL: All interactive elements (TouchableOpacity, Pressable, TextInput) MUST include a `testID` property. Format: kebab-case. Example: `testID=\"login-submit-button\"`, `testID=\"home-complaint-quick-action\"`.",
+    "touch_targets": "Minimum size 44x44 points for all actionable icons or buttons to conform with mobile accessibility standards."
+  },
+  "instructions_to_main_agent": {
+    "tech_stack": "React Native, Expo, React Navigation.",
+    "architecture": "Mobile-First styling natively. Build reusable UI components (Button, Card, Input) referencing these exact values. Do not use generic component libraries if they clash with these border-radii or colors.",
+    "dark_mode_implementation": "Use a Theme provider context or React Navigation's DarkTheme to map these specific hex codes. Avoid arbitrary color codes outside of this JSON.",
+    "styling_engine": "If using pure StyleSheet, define a centralized `theme.js` containing these color palettes and typography rules. If using NativeWind, configure `tailwind.config.js` with these precise scales and hex values.",
+    "testing": "Do not forget to inject `testID` props across the entire interface. The testing layer relies on it."
+  }
+}
